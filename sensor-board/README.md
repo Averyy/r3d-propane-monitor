@@ -46,7 +46,10 @@ The boards come without a cable. You also need a Qwiic / STEMMA QT cable ([build
 | R1, R2 | 4.7 kΩ 0603 | C23162 |
 | CN1 | CJT A1002WR-S-4P | C239522 |
 
-C499458 is the older ams order code. If it's unavailable, use C55240803 (AS5600-ASOT-SOIC8), the newer code with an identical datasheet.
+C499458 is the older ams order code. If it's unavailable, use either of these:
+
+- C79815 (AS5600-ASOM): the same chip and package as C499458, supplied on a smaller reel.
+- C55240803 (AS5600-ASOT-SOIC8): the newer order code, with an identical datasheet.
 
 ### Cost
 
